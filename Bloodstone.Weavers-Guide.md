@@ -1,4 +1,4 @@
-With this library you can easily serialize auto-properties or fields, require component with component auto-collect from field/property definition with [`RequireAttribute`](Bloodstone.Weavers#requireattribute).
+With this library you can easily serialize auto-properties or fields, require component with component auto-collect from field/property declaration with [`RequireAttribute`](Bloodstone.Weavers#requireattribute).
 
 **Featured:**
 - [`SerializeAttribute`](Bloodstone.Weavers#serializeattribute) forces serialization of field/auto-property.
