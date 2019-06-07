@@ -1,11 +1,11 @@
-## [Bloodstone](Bloodstone)
+## [Bloodstone](Bloodstone.Weavers)
 
-- [`DisplayNameAttribute`](Bloodstone#displaynameattribute)
-- [`ReadOnlyAttribute`](Bloodstone#readonlyattribute)
-- [`RequireAttribute`](Bloodstone#requireattribute)
-- [`SerializeAttribute`](Bloodstone#serializeattribute)
-- [`SerializedAsAttribute`](Bloodstone#serializedasattribute)
-- [`SliderAttribute`](Bloodstone#sliderattribute)
+- [`DisplayNameAttribute`](Bloodstone.Weavers#displaynameattribute)
+- [`ReadOnlyAttribute`](Bloodstone.Weavers#readonlyattribute)
+- [`RequireAttribute`](Bloodstone.Weavers#requireattribute)
+- [`SerializeAttribute`](Bloodstone.Weavers#serializeattribute)
+- [`SerializedAsAttribute`](Bloodstone.Weavers#serializedasattribute)
+- [`SliderAttribute`](Bloodstone.Weavers#sliderattribute)
 
 
 ## [Bloodstone.Editor](Bloodstone.Weavers-Editor)
