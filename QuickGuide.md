@@ -1,0 +1,9 @@
+With this library you can easily serialize auto-properties or fields, require component with component auto-collect from field/property definition with [`RequireAttribute`](Bloodstone.Weavers#requireattribute).
+
+**Featured:**
+- [`SerializeAttribute`](Bloodstone.Weavers#serializeattribute) forces serialization of field/auto-property.
+
+- [`RequireAttribute`](Bloodstone.Weavers#requireattribute) auto-collects in Editor mode and adds [RequireComponent](https://docs.unity3d.com/ScriptReference/RequireComponent.html)-like behaviour to field/auto-property's owner type
+
+Deriving from [`SerializeAttribute`](Bloodstone.Weavers#serializeattribute) makes *attribute* implicit force serialization of field/auto-property with *that attribute*.
+
