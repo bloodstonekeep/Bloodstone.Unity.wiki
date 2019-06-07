@@ -8,11 +8,11 @@
 - [`SliderAttribute`](Bloodstone#sliderattribute)
 
 
-## [Bloodstone.Editor](Bloodstone.Editor)
+## [Bloodstone.Editor](Bloodstone.Weavers-Editor)
 
-- [`DisplayNamePropertyDrawer`](Bloodstone#displaynamepropertydrawer)
-- [`ReadOnlyPropertyDrawer`](Bloodstone#readonlypropertydrawer)
-- [`RequirePropertyDrawer`](Bloodstone#requirepropertydrawer)
-- [`SerializePropertyDrawer`](Bloodstone#serializepropertydrawer)
-- [`SliderPropertyDrawer`](Bloodstone#sliderpropertydrawer)
+- [`DisplayNamePropertyDrawer`](Bloodstone.Weavers-Editor#displaynamepropertydrawer)
+- [`ReadOnlyPropertyDrawer`](Bloodstone.Weavers-Editor#readonlypropertydrawer)
+- [`RequirePropertyDrawer`](Bloodstone.Weavers-Editor#requirepropertydrawer)
+- [`SerializePropertyDrawer`](Bloodstone.Weavers-Editor#serializepropertydrawer)
+- [`SliderPropertyDrawer`](Bloodstone.Weavers-Editor#sliderpropertydrawer)
 
