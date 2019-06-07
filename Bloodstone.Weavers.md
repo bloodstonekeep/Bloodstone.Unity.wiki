@@ -47,7 +47,7 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `Boolean` | OverrideDrawer | Should default type's drawer be overriten? | 
+| `Boolean` | OverrideDrawer | Should default type's drawer be overridden? | 
 
 
 ## `SerializedAsAttribute`
@@ -64,7 +64,7 @@ Fields
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `String` | OldName | Old name of field or auto property | 
-| `Boolean` | OverrideDrawer | Should default type's drawer be overriten? | 
+| `Boolean` | OverrideDrawer | Should default type's drawer be overridden? | 
 
 
 ## `SliderAttribute`
