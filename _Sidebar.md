@@ -2,7 +2,7 @@
 ---
 [Home](Home)    
 [Installation](Installation)    
-[Quick guide](Quick Guide)    
+[Quick guide](QuickGuide)    
 [Limitations](Limitations) 
 
 [Bloodstone](Bloodstone)
