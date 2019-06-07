@@ -1,1 +1,1 @@
-Made with ❤️ by Bloodstone / Krzysztof Begiedza
+Made with ❤️ by Bloodstone / [@Ursanon](https://github.com/Ursanon)
