@@ -5,7 +5,7 @@
 [Quick guide](QuickGuide)    
 [Limitations](Limitations) 
 
-[Bloodstone](Bloodstone)
+[Bloodstone](Bloodstone-Home)
 <details><summary>Bloodstone</summary>
 
 </details>
