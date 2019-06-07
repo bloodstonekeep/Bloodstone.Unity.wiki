@@ -8,7 +8,7 @@
 - [`SliderAttribute`](Bloodstone#sliderattribute)
 
 
-## [Bloodstone Editor](Bloodstone.Editor)
+## [Bloodstone.Editor](Bloodstone.Editor)
 
 - [`DisplayNamePropertyDrawer`](Bloodstone#displaynamepropertydrawer)
 - [`ReadOnlyPropertyDrawer`](Bloodstone#readonlypropertydrawer)
