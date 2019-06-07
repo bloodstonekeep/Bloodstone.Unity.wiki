@@ -1,12 +1,13 @@
 *Content*
 ---
 [Home](Home)    
-Installation    
-Quick guide    
-Limitations    
+[Installation](Installation)    
+[Quick guide](QuickGuide)    
+[Limitations](Limitations) 
 
+[Bloodstone](Bloodstone)
 <details><summary>Bloodstone</summary>
-<a href="https://github.com/bloodstoneteam/Bloodstone.Unity/wiki/Bloodstone">Bloodstone</a>
+
 </details>
 
 <details><summary>Bloodstone.Weavers</summary>
