@@ -7,4 +7,4 @@
 
 *API*
 ---
-[Bloodstone Weavers](Bloodstone-Weavers-Home)
+[Bloodstone Weavers](Bloodstone.Weavers-Home)
