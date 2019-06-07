@@ -1,1 +1,1 @@
-Made with ❤️ by Krzysztof Begiedza
+Made with ❤️ by Bloodstone / Krzysztof Begiedza
