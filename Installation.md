@@ -1,1 +1,1 @@
-Installation guide
+Import package. That's it!
