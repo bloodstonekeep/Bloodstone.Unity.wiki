@@ -5,5 +5,6 @@
 [Quick guide](QuickGuide)    
 [Limitations](Limitations) 
 
+*API*
+---
 [Bloodstone Weavers](Bloodstone-Weavers-Home)
-<details><summary>Bloodstone</summary>
