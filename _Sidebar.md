@@ -1,6 +1,6 @@
 *Content*
 ---
-Home    
+[Home](Home)    
 Installation    
 Quick guide    
 Limitations    
